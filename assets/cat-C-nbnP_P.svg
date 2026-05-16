@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260">
+  <!-- 꼬리 -->
+  <g class="tail" style="transform-origin: 100px 210px">
+    <path d="M 100 210 Q 160 190 175 150 Q 185 120 165 110"
+          stroke="#FF8C42" stroke-width="12" fill="none"
+          stroke-linecap="round"/>
+    <ellipse cx="162" cy="107" rx="10" ry="8" fill="#FF6B35"/>
+  </g>
+
+  <!-- 몸통 -->
+  <ellipse cx="100" cy="185" rx="55" ry="60" fill="#FF8C42"/>
+  <!-- 몸통 배 -->
+  <ellipse cx="100" cy="195" rx="30" ry="35" fill="#FFD4A3"/>
+
+  <!-- 앞발 왼쪽 -->
+  <g style="transform-origin: 70px 220px">
+    <ellipse cx="70" cy="232" rx="18" ry="12" fill="#FF8C42"/>
+    <ellipse cx="70" cy="238" rx="14" ry="8" fill="#FFD4A3"/>
+    <!-- 발톱 -->
+    <line x1="62" y1="244" x2="60" y2="248" stroke="#E07030" stroke-width="2" stroke-linecap="round"/>
+    <line x1="70" y1="245" x2="70" y2="249" stroke="#E07030" stroke-width="2" stroke-linecap="round"/>
+    <line x1="78" y1="244" x2="80" y2="248" stroke="#E07030" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 앞발 오른쪽 -->
+  <g style="transform-origin: 130px 220px">
+    <ellipse cx="130" cy="232" rx="18" ry="12" fill="#FF8C42"/>
+    <ellipse cx="130" cy="238" rx="14" ry="8" fill="#FFD4A3"/>
+    <line x1="122" y1="244" x2="120" y2="248" stroke="#E07030" stroke-width="2" stroke-linecap="round"/>
+    <line x1="130" y1="245" x2="130" y2="249" stroke="#E07030" stroke-width="2" stroke-linecap="round"/>
+    <line x1="138" y1="244" x2="140" y2="248" stroke="#E07030" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 머리 -->
+  <ellipse cx="100" cy="115" rx="52" ry="50" fill="#FF8C42"/>
+
+  <!-- 귀 왼쪽 (바깥) -->
+  <polygon points="52,78 38,45 72,65" fill="#FF8C42"/>
+  <!-- 귀 왼쪽 (안쪽) -->
+  <polygon points="54,74 44,52 68,67" fill="#FFB6C1"/>
+
+  <!-- 귀 오른쪽 (바깥) -->
+  <polygon points="148,78 162,45 128,65" fill="#FF8C42"/>
+  <!-- 귀 오른쪽 (안쪽) -->
+  <polygon points="146,74 156,52 132,67" fill="#FFB6C1"/>
+
+  <!-- 눈 왼쪽 -->
+  <g style="transform-origin: 80px 108px">
+    <ellipse cx="80" cy="108" rx="13" ry="14" fill="#2ECC71"/>
+    <ellipse cx="80" cy="108" rx="7" ry="10" fill="#1a1a2e"/>
+    <circle cx="84" cy="104" r="3" fill="white"/>
+    <circle cx="76" cy="112" r="1.5" fill="white"/>
+  </g>
+
+  <!-- 눈 오른쪽 -->
+  <g style="transform-origin: 120px 108px">
+    <ellipse cx="120" cy="108" rx="13" ry="14" fill="#2ECC71"/>
+    <ellipse cx="120" cy="108" rx="7" ry="10" fill="#1a1a2e"/>
+    <circle cx="124" cy="104" r="3" fill="white"/>
+    <circle cx="116" cy="112" r="1.5" fill="white"/>
+  </g>
+
+  <!-- 코 -->
+  <ellipse cx="100" cy="125" rx="8" ry="6" fill="#FF6B9D"/>
+  <!-- 코 하이라이트 -->
+  <ellipse cx="97" cy="123" rx="3" ry="2" fill="#FFB6C1" opacity="0.6"/>
+
+  <!-- 입 -->
+  <path d="M 100 131 Q 88 140 82 137" stroke="#E07030" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 100 131 Q 112 140 118 137" stroke="#E07030" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- 수염 왼쪽 -->
+  <line x1="85" y1="128" x2="50" y2="122" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+  <line x1="85" y1="132" x2="48" y2="132" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+  <line x1="85" y1="136" x2="52" y2="142" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- 수염 오른쪽 -->
+  <line x1="115" y1="128" x2="150" y2="122" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+  <line x1="115" y1="132" x2="152" y2="132" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+  <line x1="115" y1="136" x2="148" y2="142" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- 이마 줄무늬 -->
+  <path d="M 90 80 Q 100 72 110 80" stroke="#E07030" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 85 90 Q 100 78 115 90" stroke="#E07030" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M 95 75 L 95 65" stroke="#E07030" stroke-width="2" opacity="0.5"/>
+  <path d="M 100 73 L 100 62" stroke="#E07030" stroke-width="2" opacity="0.5"/>
+  <path d="M 105 75 L 105 65" stroke="#E07030" stroke-width="2" opacity="0.5"/>
+
+  <!-- 볼 홍조 -->
+  <ellipse cx="68" cy="125" rx="12" ry="8" fill="#FFB6C1" opacity="0.5"/>
+  <ellipse cx="132" cy="125" rx="12" ry="8" fill="#FFB6C1" opacity="0.5"/>
+</svg>
