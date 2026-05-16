@@ -1,0 +1,62 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.layout__title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #FFD700;
+  text-align: center;
+  margin-bottom: 8px;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+  letter-spacing: 0.05em;
+}
+
+.layout__title-emoji {
+  display: inline-block;
+  animation: dance 1.2s ease-in-out infinite;
+}
+
+.layout__subtitle {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 1rem;
+  margin-bottom: 32px;
+  letter-spacing: 0.08em;
+}
+
+.layout__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+/* 태블릿 */
+@media (max-width: 768px) {
+  .layout {
+    padding: 28px 16px;
+  }
+  .layout__title {
+    font-size: 2rem;
+  }
+}
+
+/* 모바일 */
+@media (max-width: 480px) {
+  .layout {
+    padding: 20px 12px;
+  }
+  .layout__title {
+    font-size: 1.6rem;
+  }
+  .layout__subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+}
